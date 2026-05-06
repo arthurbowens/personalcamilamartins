@@ -1,3 +1,32 @@
 /* You can add global styles to this file, and also import other style files */
 
-@import "tailwindcss";
+@import 'tailwindcss';
+
+@theme {
+  --color-cream: #faf7f4;
+  --color-cream-dark: #f0e8e4;
+  --color-wine: #6e2d3d;
+  --color-wine-muted: #8f4a5c;
+  --color-rose-dust: #c9a8a8;
+  --color-charcoal: #2a2224;
+  --color-muted: #5c4f52;
+  --color-accent: #b8956a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-charcoal antialiased;
+    font-family: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Outfit', 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  }
+}
